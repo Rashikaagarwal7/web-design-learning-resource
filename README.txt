@@ -39,12 +39,3 @@ TECHNOLOGIES
 
 PROJECT SCOPE
 This is a static frontend project. Form validation is a browser demonstration only. The to-do list is temporary and is cleared when the page reloads. No user information is submitted or stored.
-
-BEFORE YOUR EVALUATION
-Replace sample student names if required and practise explaining the HTML structure, CSS selectors and box model, JavaScript event handlers, and XML/DTD/XSD examples.
-
-SYLLABUS-LEVEL CODING NOTE
-The project uses simple HTML page elements, CSS selectors and box-model properties,
-Flexbox, hover styling and media queries. JavaScript uses variables, functions,
-if/else conditions, button events and basic DOM methods. No framework or backend
-is included. The mobile menu and other unnecessary advanced techniques were removed.
