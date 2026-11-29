@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JavaScript | WebLab</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+<div class="site-header">
+  <div class="nav-wrap">
+    <a class="brand" href="index.html"><span class="brand-mark">W</span><span>Web<span class="brand-light">Lab</span><small>LEARN • BUILD • PRACTISE</small></span></a>
+    <div class="nav-links">
+      <a href="index.html">Home</a><a href="html.html">HTML</a><a href="css.html">CSS</a><a href="javascript.html">JavaScript</a><a href="xml.html">XML</a><a class="nav-practice" href="practice.html">Practicals ↗</a>
+    </div>
+  </div>
+</div>
+<div class="page-shell">
+  <div class="page-intro"><p class="eyebrow">03 / INTERACTION</p><h1>JavaScript <em>basics</em></h1><p>JavaScript makes webpages interactive. It can store values, make decisions, respond to events and change page content.</p></div>
+  <div class="lesson-grid">
+    <div class="lesson-card"><div class="lesson-top"><span class="lesson-index">01</span><span class="tag">VARIABLES</span></div><h2>Store information</h2><p>Use <code>let</code> for values that can change and <code>const</code> when reassignment is not needed.</p><pre><code>let student = "Aarav";
+let marks = 85;
+const subject = "Web Tech";</code></pre></div>
+    <div class="lesson-card"><div class="lesson-top"><span class="lesson-index">02</span><span class="tag">OPERATORS</span></div><h2>Work with values</h2><ul class="clean-list"><li><code>+ - * / %</code><span>Arithmetic</span></li><li><code>= += -=</code><span>Assignment</span></li><li><code>=== &gt; &lt; !==</code><span>Comparison</span></li><li><code>&amp;&amp; || !</code><span>Logical</span></li></ul></div>
+    <div class="lesson-card"><div class="lesson-top"><span class="lesson-index">03</span><span class="tag">CONDITIONS &amp; LOOPS</span></div><h2>Make decisions</h2><pre><code>if (marks >= 40) {
+  console.log("Pass");
+} else {
+  console.log("Try again");
+}
+
+for (let i = 1; i <= 3; i++) {
+  console.log(i);
+}</code></pre></div>
+    <div class="lesson-card"><div class="lesson-top"><span class="lesson-index">04</span><span class="tag">FUNCTIONS</span></div><h2>Reuse instructions</h2><pre><code>function greet(name) {
+  return "Hello " + name;
+}
+
+greet("Riya");</code></pre><p>A function groups instructions that can be called when needed.</p></div>
+    <div class="lesson-card wide"><div class="lesson-top"><span class="lesson-index">05</span><span class="tag">DOM &amp; EVENTS</span></div><h2>Change a webpage</h2><p>The DOM lets JavaScript select HTML elements and update their content. Events run code after an action, such as a button click.</p><pre><code>document.getElementById("demo").textContent =
+  "The text has changed!";</code></pre><div class="demo-action"><p id="domExample">This text is ready to be changed.</p><button class="button button-dark" type="button" onclick="changeText()">Change the text</button></div></div>
+  </div>
+  <div class="page-next"><span>READY TO TRY?</span><a href="practice.html">Open the working practicals →</a></div>
+</div>
+<div class="site-footer"><div><strong>WebLab</strong><span> A student learning resource for Web Technology Lab</span></div><p>Made with HTML, CSS, JavaScript and XML.</p></div>
+</body>
+</html>

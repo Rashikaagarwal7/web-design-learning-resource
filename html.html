@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML | WebLab</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+<div class="site-header">
+  <div class="nav-wrap">
+    <a class="brand" href="index.html"><span class="brand-mark">W</span><span>Web<span class="brand-light">Lab</span><small>LEARN • BUILD • PRACTISE</small></span></a>
+    <div class="nav-links">
+      <a href="index.html">Home</a><a href="html.html">HTML</a><a href="css.html">CSS</a><a href="javascript.html">JavaScript</a><a href="xml.html">XML</a><a class="nav-practice" href="practice.html">Practicals ↗</a>
+    </div>
+  </div>
+</div>
+<div class="page-shell">
+  <div class="page-intro"><p class="eyebrow">01 / PAGE STRUCTURE</p><h1>HTML <em>basics</em></h1><p>HTML gives a webpage its structure. It tells the browser which parts are headings, paragraphs, links, images, tables or forms.</p></div>
+  <div class="lesson-grid">
+    <div class="lesson-card wide"><div class="lesson-top"><span class="lesson-index">01</span><span class="tag">DOCUMENT</span></div><h2>A basic HTML page</h2><p>Every HTML page has a head for page information and a body for visible content.</p><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+  &lt;head&gt;&lt;title&gt;My Page&lt;/title&gt;&lt;/head&gt;
+  &lt;body&gt;
+    &lt;h1&gt;Hello!&lt;/h1&gt;
+    &lt;p&gt;My first webpage.&lt;/p&gt;
+  &lt;/body&gt;
+&lt;/html&gt;</code></pre></div>
+    <div class="lesson-card"><div class="lesson-top"><span class="lesson-index">02</span><span class="tag">COMMON TAGS</span></div><h2>Useful elements</h2><ul class="clean-list"><li><code>&lt;h1&gt; – &lt;h6&gt;</code><span>Headings</span></li><li><code>&lt;p&gt;</code><span>Paragraph</span></li><li><code>&lt;ul&gt;, &lt;ol&gt;, &lt;li&gt;</code><span>Lists</span></li><li><code>&lt;a&gt;</code><span>Links</span></li><li><code>&lt;img&gt;</code><span>Images</span></li></ul></div>
+    <div class="lesson-card"><div class="lesson-top"><span class="lesson-index">03</span><span class="tag">TABLES</span></div><h2>Rows and columns</h2><p>Tables organise information. Use <code>rowspan</code> to join rows and <code>colspan</code> to join columns.</p><div class="table-scroll"><table><tr><th>Day</th><th>9–10</th><th>10–11</th></tr><tr><td>Mon</td><td>HTML</td><td rowspan="2">Lab</td></tr><tr><td>Tue</td><td>CSS</td></tr><tr><td>Wed</td><td colspan="2">Practice session</td></tr></table></div></div>
+    <div class="lesson-card wide"><div class="lesson-top"><span class="lesson-index">04</span><span class="tag">FORMS</span></div><h2>Collecting user input</h2><p>Forms use labels and input fields to collect information. Different input types suit different data.</p><pre><code>&lt;form&gt;
+  &lt;label for="name"&gt;Name&lt;/label&gt;
+  &lt;input type="text" id="name"&gt;
+  &lt;label for="email"&gt;Email&lt;/label&gt;
+  &lt;input type="email" id="email"&gt;
+  &lt;button type="submit"&gt;Send&lt;/button&gt;
+&lt;/form&gt;</code></pre></div>
+  </div>
+  <div class="try-panel"><div><p class="eyebrow">PRACTICAL 01 &amp; 03</p><h2>Try a mini registration form</h2><p>Enter a name and email, then use the button to display a simple message.</p></div><form id="sampleRegistration" class="mini-form"><label for="studentName">Your name</label><input id="studentName" type="text" placeholder="e.g. Riya"><label for="studentEmail">Email address</label><input id="studentEmail" type="email" placeholder="name@example.com"><button class="button button-dark" type="button" onclick="showRegistration()">Check details</button><p id="registrationResult" class="message"></p></form></div>
+  <div class="page-next"><span>UP NEXT</span><a href="css.html">CSS — Style your page →</a></div>
+</div>
+<div class="site-footer"><div><strong>WebLab</strong><span> A student learning resource for Web Technology Lab</span></div><p>Made with HTML, CSS, JavaScript and XML.</p></div>
+</body>
+</html>

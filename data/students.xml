@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE students SYSTEM "students.dtd">
+<students>
+    <student id="101">
+        <name>Aarav</name>
+        <branch>CSBS</branch>
+        <year>1</year>
+    </student>
+    <student id="102">
+        <name>Riya</name>
+        <branch>CSBS</branch>
+        <year>1</year>
+    </student>
+</students>

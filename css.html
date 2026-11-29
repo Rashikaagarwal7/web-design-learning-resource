@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS | WebLab</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+<div class="site-header">
+  <div class="nav-wrap">
+    <a class="brand" href="index.html"><span class="brand-mark">W</span><span>Web<span class="brand-light">Lab</span><small>LEARN • BUILD • PRACTISE</small></span></a>
+    <div class="nav-links">
+      <a href="index.html">Home</a><a href="html.html">HTML</a><a href="css.html">CSS</a><a href="javascript.html">JavaScript</a><a href="xml.html">XML</a><a class="nav-practice" href="practice.html">Practicals ↗</a>
+    </div>
+  </div>
+</div>
+<div class="page-shell">
+  <div class="page-intro"><p class="eyebrow">02 / PAGE APPEARANCE</p><h1>CSS <em>basics</em></h1><p>CSS controls how HTML elements look. It adds colors, fonts, spacing and layouts to a webpage.</p></div>
+  <div class="lesson-grid">
+    <div class="lesson-card"><div class="lesson-top"><span class="lesson-index">01</span><span class="tag">SYNTAX</span></div><h2>Write a CSS rule</h2><p>A selector chooses an element. Declarations set its properties and values.</p><pre><code>p {
+  color: #315f77;
+  font-size: 18px;
+}</code></pre></div>
+    <div class="lesson-card"><div class="lesson-top"><span class="lesson-index">02</span><span class="tag">SELECTORS</span></div><h2>Choose elements</h2><ul class="clean-list"><li><code>p { }</code><span>Tag selector</span></li><li><code>.note { }</code><span>Class selector</span></li><li><code>#header { }</code><span>ID selector</span></li><li><code>a:hover { }</code><span>Hover state</span></li></ul></div>
+    <div class="lesson-card wide"><div class="lesson-top"><span class="lesson-index">03</span><span class="tag">BOX MODEL</span></div><h2>Every element is a box</h2><p>The box model contains content, padding, border and margin. These control the space around an element.</p><div class="box-model-demo"><div class="bm-margin"><span>Margin</span><div class="bm-border"><span>Border</span><div class="bm-padding"><span>Padding</span><div class="bm-content">Content</div></div></div></div></div><pre><code>.card {
+  margin: 20px;
+  padding: 16px;
+  border: 2px solid #315f77;
+}</code></pre></div>
+    <div class="lesson-card"><div class="lesson-top"><span class="lesson-index">04</span><span class="tag">FLEXBOX</span></div><h2>Arrange items</h2><p>Flexbox places child elements in a row or column.</p><div class="flex-demo"><span>HTML</span><span>CSS</span><span>JS</span></div><pre><code>.container {
+  display: flex;
+  margin: 12px;
+  justify-content: center;
+}</code></pre></div>
+    <div class="lesson-card"><div class="lesson-top"><span class="lesson-index">05</span><span class="tag">RESPONSIVE</span></div><h2>Adapt to screen size</h2><p>A media query applies styles when a screen matches a condition.</p><pre><code>@media (max-width: 600px) {
+  .container {
+    flex-direction: column;
+  }
+}</code></pre></div>
+  </div>
+  <div class="try-panel"><div><p class="eyebrow">PRACTICAL 05 &amp; 06</p><h2>See a hover menu</h2><p>Move your pointer over the links. The background changes using <code>:hover</code> and a simple CSS hover rule.</p></div><div class="hover-demo"><a href="#home">Home</a><a href="#about">About</a><a href="#topics">Topics</a><a href="#contact">Contact</a></div></div>
+  <div class="page-next"><span>UP NEXT</span><a href="javascript.html">JavaScript — Add interaction →</a></div>
+</div>
+<div class="site-footer"><div><strong>WebLab</strong><span> A student learning resource for Web Technology Lab</span></div><p>Made with HTML, CSS, JavaScript and XML.</p></div>
+</body>
+</html>
