@@ -1,5 +1,4 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE students SYSTEM "students.dtd">
 <students>
     <student id="101">
         <name>Aarav</name>

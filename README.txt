@@ -28,14 +28,21 @@ Web_Design_Learning_Resource/
 |   |-- script.js       Simple JavaScript interactions
 |-- data/
     |-- students.xml    Sample student data
-    |-- students.dtd    DTD rules for the XML document
-    |-- students.xsd    XML Schema example
 
 TECHNOLOGIES
 - HTML for page structure and forms
 - CSS for styling, Flexbox, hover effects and media queries
 - JavaScript for variables, functions, conditions, button events, DOM updates, validation, to-do list and calculator
-- XML, DTD and XSD for structured student data
+- XML for structured student data
 
 PROJECT SCOPE
 This is a static frontend project. Form validation is a browser demonstration only. The to-do list is temporary and is cleared when the page reloads. No user information is submitted or stored.
+
+BEFORE YOUR EVALUATION
+Replace sample student names if required and practise explaining the HTML structure, CSS selectors and box model, JavaScript event handlers, and XML examples.
+
+SYLLABUS-LEVEL CODING NOTE
+The project uses simple HTML page elements, CSS selectors and box-model properties,
+Flexbox, hover styling and media queries. JavaScript uses variables, functions,
+if/else conditions, button events and basic DOM methods. No framework or backend
+is included. The mobile menu and other unnecessary advanced techniques were removed.

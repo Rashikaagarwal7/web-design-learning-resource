@@ -8,14 +8,15 @@
   <script src="js/script.js" defer></script>
 </head>
 <body>
+<div class="layout">
 <div class="site-header">
-  <div class="nav-wrap">
-    <a class="brand" href="index.html"><span class="brand-mark">W</span><span>Web<span class="brand-light">Lab</span><small>LEARN • BUILD • PRACTISE</small></span></a>
-    <div class="nav-links">
-      <a href="index.html">Home</a><a href="html.html">HTML</a><a href="css.html">CSS</a><a href="javascript.html">JavaScript</a><a href="xml.html">XML</a><a class="nav-practice" href="practice.html">Practicals ↗</a>
-    </div>
+  <a class="brand" href="index.html"><span class="brand-mark">W</span><span>Web<span class="brand-light">Lab</span><small>LEARN • BUILD • PRACTISE</small></span></a>
+  <div class="nav-links">
+    <a href="index.html">Home</a><a href="html.html">HTML</a><a href="css.html">CSS</a><a href="javascript.html">JavaScript</a><a class="active" href="xml.html">XML</a><a class="nav-practice" href="practice.html">Practicals ↗</a>
   </div>
+  <p class="side-note">Web Technology Lab<br>MITS Gwalior</p>
 </div>
+<div class="content">
 <div class="page-shell">
   <div class="page-intro"><p class="eyebrow">04 / STRUCTURED DATA</p><h1>XML <em>basics</em></h1><p>XML stands for Extensible Markup Language. It stores and describes information using tags that you create.</p></div>
   <div class="lesson-grid">
@@ -26,14 +27,13 @@
   &lt;year&gt;1&lt;/year&gt;
 &lt;/student&gt;</code></pre><p>The <code>id</code> is an attribute. The name, branch and year are child elements.</p></div>
     <div class="lesson-card"><div class="lesson-top"><span class="lesson-index">02</span><span class="tag">WELL-FORMED</span></div><h2>XML syntax rules</h2><ul class="clean-list"><li>One root element<span>Required</span></li><li>Close every tag<span>Matching tags</span></li><li>Proper nesting<span>Correct order</span></li><li>Use quoted attributes<span><code>id="101"</code></span></li><li>Case-sensitive names<span><code>Name</code> ≠ <code>name</code></span></li></ul></div>
-    <div class="lesson-card"><div class="lesson-top"><span class="lesson-index">03</span><span class="tag">DTD &amp; XSD</span></div><h2>Describe the rules</h2><p>A DTD defines allowed elements and their order. XML Schema (XSD) can also define data types such as string and integer.</p><pre><code>&lt;!ELEMENT student (name, year)&gt;
-&lt;!ELEMENT name (#PCDATA)&gt;
-&lt;!ELEMENT year (#PCDATA)&gt;</code></pre><p class="small-note">Sample files are included in the <code>data</code> folder.</p></div>
-    <div class="lesson-card"><div class="lesson-top"><span class="lesson-index">04</span><span class="tag">HTML VS XML</span></div><h2>Different purposes</h2><ul class="compare-list"><li><b>HTML</b><span>Structures webpage content using predefined tags.</span></li><li><b>XML</b><span>Stores and describes data using custom tags.</span></li></ul></div>
+    <div class="lesson-card"><div class="lesson-top"><span class="lesson-index">03</span><span class="tag">HTML VS XML</span></div><h2>Different purposes</h2><ul class="compare-list"><li><b>HTML</b><span>Structures webpage content using predefined tags.</span></li><li><b>XML</b><span>Stores and describes data using custom tags.</span></li></ul></div>
   </div>
-  <div class="try-panel"><div><p class="eyebrow">PRACTICAL 04</p><h2>Explore the sample data</h2><p>Open the included XML, DTD and XSD files in a text editor to see how the student records and their rules are written.</p></div><div class="file-chips"><span>students.xml</span><span>students.dtd</span><span>students.xsd</span></div></div>
+  <div class="try-panel"><div><p class="eyebrow">PRACTICAL 04</p><h2>Explore the sample data</h2><p>Open the included students.xml file in a text editor to see how the student records are written.</p></div><div class="file-chips"><span>students.xml</span></div></div>
   <div class="page-next"><span>CONTINUE</span><a href="practice.html">Practicals — Test what you learned →</a></div>
 </div>
 <div class="site-footer"><div><strong>WebLab</strong><span> A student learning resource for Web Technology Lab</span></div><p>Made with HTML, CSS, JavaScript and XML.</p></div>
+</div>
+</div>
 </body>
 </html>
